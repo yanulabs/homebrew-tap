@@ -13,6 +13,9 @@ intelligence MCP server:
 brew install yanulabs/tap/goray
 ```
 
+On Homebrew 7 and newer, the first install may ask you to trust the tap. If you
+need to do it explicitly, run `brew trust yanulabs/tap` and retry the install.
+
 Upgrade:
 
 ```sh
