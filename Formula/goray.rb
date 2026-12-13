@@ -6,25 +6,25 @@ class Goray < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/yanulabs/goray/releases/download/v0.4.0/goray_0.4.0_darwin_arm64.tar.gz"
-      sha256 "51ec9265a54a3f3a123343a7c80bc8b070ba38cc6447c88acfabdfde5ec0df21"
+      url "https://github.com/yanulabs/goray/releases/download/v0.5.0/goray_0.5.0_darwin_arm64.tar.gz"
+      sha256 "bb3e429204f78d5f14cd03d9beccf59517264bd3b880fda6a1367ea89b8ab7b3"
     end
 
     on_intel do
-      url "https://github.com/yanulabs/goray/releases/download/v0.4.0/goray_0.4.0_darwin_amd64.tar.gz"
-      sha256 "1db6129b3b1bd78e007d4d284b3a64685bd1028280ddbf785a999bf1ab995ef4"
+      url "https://github.com/yanulabs/goray/releases/download/v0.5.0/goray_0.5.0_darwin_amd64.tar.gz"
+      sha256 "f067f3ddb1e5d2e8121f25b2d8c8554f65f8af3dcaa966b228892a9973f0cad6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yanulabs/goray/releases/download/v0.4.0/goray_0.4.0_linux_arm64.tar.gz"
-      sha256 "88bbd12ff548fa0ff06d5fff5427d55563eae8914be90550b7c138f0059f3b04"
+      url "https://github.com/yanulabs/goray/releases/download/v0.5.0/goray_0.5.0_linux_arm64.tar.gz"
+      sha256 "3f2653c77960630faa878b1d094fc1d42d2c8518e95469ad57b8da32ce5e0dc8"
     end
 
     on_intel do
-      url "https://github.com/yanulabs/goray/releases/download/v0.4.0/goray_0.4.0_linux_amd64.tar.gz"
-      sha256 "eccb286c6229e58929311bbd0256192ea29b9ddcf1bf7c908d3f20f7131ae0e7"
+      url "https://github.com/yanulabs/goray/releases/download/v0.5.0/goray_0.5.0_linux_amd64.tar.gz"
+      sha256 "beea85ef1958da8f58c8abe7838381da069e47cc1b3d2cb140adcbb677c7eba2"
     end
   end
 
